@@ -1,0 +1,15 @@
+# SetKaroo
+
+> Free tools for India: passport and exam form photos at exact KB with background removal, Hindi and English typing tests, and money calculators. Everything runs in the browser; photos never leave the phone.
+
+## Tools
+- Passport Photo: background remove, normal blue default, exact KB, 8-photo sheet
+- Exam Form Photo and Signature resize (SSC, IBPS/SBI, JEE/NEET, JSSC, Bihar SSC, UP Police)
+- Class Link: teacher sets photo rules once, students download roll-number files, batch checker
+- JPG to PDF, PDF Compressor to exact KB (100/200/500KB), Age on cut-off date
+- Typing tests: English, Hindi, SSC CHSL, SSC CGL DEST, RRB, UPSSSC, Court, JSSC
+- Calculators: EMI, SIP, GST, Income Tax, House Cost, Land (kattha/dismil/bigha), CGPA, Percentage
+
+## Site
+- Home: https://setkaroo.in/
+- Made by Ankit opvs: https://ankitopvs.vercel.app/

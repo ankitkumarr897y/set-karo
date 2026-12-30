@@ -1,0 +1,3 @@
+# AdSense approval ke baad yahan apni line daalo, is format me:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Upar wali line se # hata kar X ki jagah apni publisher ID likhna hai.

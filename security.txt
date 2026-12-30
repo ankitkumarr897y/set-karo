@@ -1,0 +1,3 @@
+Contact: https://ankitopvs.vercel.app/
+Preferred-Languages: en, hi
+Canonical: https://setkaroo.in/security.txt
