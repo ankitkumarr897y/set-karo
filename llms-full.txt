@@ -1,4 +1,4 @@
-# SetKaroo
+# Set Karo
 
 > Free tools for India: passport and exam form photos at exact KB with background removal, Hindi and English typing tests, and money calculators. Everything runs in the browser; photos never leave the phone.
 
@@ -11,5 +11,5 @@
 - Calculators: EMI, SIP, GST, Income Tax, House Cost, Land (kattha/dismil/bigha), CGPA, Percentage
 
 ## Site
-- Home: https://setkaroo.in/
+- Home: https://set-karo.vercel.app/
 - Made by Ankit opvs: https://ankitopvs.vercel.app/

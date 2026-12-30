@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://setkaroo.in/sitemap.xml
-Sitemap: https://setkaroo.in/index.xml
+Sitemap: https://set-karo.vercel.app/sitemap.xml
+Sitemap: https://set-karo.vercel.app/index.xml
